@@ -82,6 +82,7 @@
   "clips": {
     "trees": "trees.json", "hap": "hap", "spk": "spk"
   },
+  "live": {"gain": 0.5370002, "ground_gain": 1.5426925, "scene_gain": 1.1060009, "speaker": true},
   "haptic_trim": [["Stargazer_(Active|Open)", 0.0], ["Arm_GrappleGun_Fail", 0.0], ["ToughSpecialHit|Hit_Groggy|Fatal_Groggy", 1.0], ["_SK_WS_.*_SS_", 0.2], ["_SK_WS_.*_S_", 0.3], ["_SK_WS_.*_M_", 0.45], ["_SK_WS_.*_(L|XL)_", 0.65], ["_SK_WS_", 0.35],
                   ["_SK_Hit_.*_L_", 1.1], ["_SK_Hit_.*_M_", 0.9], ["_SK_Hit_.*_S_", 0.7],
                   ["PerfectGuard|FableArts_Parry", 1.3], ["FinishHit|Hit_Dead|WeaponBreak", 1.0], ["Rustle_Dmg", 0.8], ["GetHit_.*Guard", 0.8],
