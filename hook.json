@@ -33,7 +33,31 @@
    "EndFilter": "SE_CIN_,Crane_Activation,StoneBridge,Wagon_Movement,SnowBall_Roll,Shark_Dead_Ice,Train_Slide,BossGate_SlidingDoor,DoubleDoor,Portcullis,Boss_Wood,Cathedral_Boss,Lever_Active,HeavySafe_Open",
    "SoundOffset": "18",
    "OwnerNameOffset": "44",
-   "LocationOffset": "230"
+   "LocationOffset": "230",
+   "MixerGetNextBuffer": [
+    "48 89 5C 24 20 55 57 41 57 48 83 EC 40 4C 8D B9 A0 00 00 00 48 8B E9 49 8B CF 48 8B FA FF 15 ?? ?? ?? ?? 85 C0 0F 84 10",
+    "+3979750"
+   ],
+   "MixerBufferInit": [
+    "40 53 48 83 EC 30 83 89 F0 00 00 00 01 48 8B D9 8B 89 88 00 00 00 85 C9 74 23 83 E9 01 74 1E 83 E9 01 74 09 83 F9 01",
+    "+39795e0"
+   ],
+   "MixerBufferDtor": [
+    "40 53 41 55 41 56 48 83 EC 30 48 8D 05 ?? ?? ?? ?? 48 89 74 24 58 48 8D 99 A0 00 00 00 48 89 01 4C 8B F1 4C 89 7C 24 20 48 8B CB FF 15",
+    "+39793f0"
+   ],
+   "BufWaveOffset": "58",
+   "BufChannelsOffset": "84",
+   "BufQueuedOffset": "8",
+   "BufLoopOffset": "80",
+   "BufFlagsOffset": "f0",
+   "BufFinishedBit": "2",
+   "BufSeekingBit": "8",
+   "WaveRateOffset": "260",
+   "WaveDurationOffset": "108",
+   "LiveCapFrames": "144000",
+   "LiveLongCapFrames": "28800000",
+   "LiveLongFilter": "+SE_CIN_,Crane_Activation,StoneBridge,Wagon_Movement,SnowBall_Roll,Shark_Dead_Ice,Train_Slide,BossGate_SlidingDoor,DoubleDoor_Push,DoubleDoor_Pull,DoubleDoor_Boss,Portcullis,Boss_Wood,Cathedral_Boss,Lever_Active,HeavySafe_Open,GreenHunter_Cry,Castle_Earthquake"
   }
  }
 }
