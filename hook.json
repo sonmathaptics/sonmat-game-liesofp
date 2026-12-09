@@ -57,7 +57,7 @@
    "WaveDurationOffset": "108",
    "LiveCapFrames": "144000",
    "LiveLongCapFrames": "28800000",
-   "LiveLongFilter": "+SE_CIN_,Crane_Activation,StoneBridge,Wagon_Movement,SnowBall_Roll,Shark_Dead_Ice,Train_Slide,BossGate_SlidingDoor,DoubleDoor_Push,DoubleDoor_Pull,DoubleDoor_Boss,Portcullis,Boss_Wood,Cathedral_Boss,Lever_Active,HeavySafe_Open,GreenHunter_Cry,Castle_Earthquake,SE_PC_SK_FX_Fire_Burn_Start,SE_PC_SK_FX_Fire_Burn_End,SE_NPC_SK_FX_FIre_Explo_Heavy_01"
+   "LiveLongFilter": "+SE_CIN_,Crane_Activation,StoneBridge,Wagon_Movement,SnowBall_Roll,Shark_Dead_Ice,Train_Slide,BossGate_SlidingDoor,DoubleDoor_Push,DoubleDoor_Pull,DoubleDoor_Boss,Portcullis,Boss_Wood,Cathedral_Boss,Lever_Active,HeavySafe_Open,GreenHunter_Cry,Castle_Earthquake,SE_PC_SK_FX_Fire_Burn_Start,SE_PC_SK_FX_Fire_Burn_End,SE_NPC_SK_FX_FIre_Explo_Heavy_01,Stargazer_Active_,PerfectGuard,PhoneRing,ToughSpecialHit_,Groggy"
   }
  }
 }
