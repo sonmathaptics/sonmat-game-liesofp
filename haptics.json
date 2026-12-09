@@ -245,6 +245,7 @@
   "weather": {
     "on": "^AMB_SS_Rain_(?!Drip)|^AMB_OS_Thunder",
     "layer": "^AMB_SS_Rain_(\\w+?)_Set",
+    "off": "^SE_PC_MT_Teleport_Start",
     "hold": 45,
     "rate": 14,
     "peak": 0.2,
