@@ -258,7 +258,7 @@
     "rumble": {"rough": "quake", "match": "Thunder", "gap": 18, "chance": 0.5, "peak": 0.35}
   },
 
-  "cutscene": {"end": "^MU_MS_", "tracks": "trees_seq.json", "dir": "seq", "gain": 2.0, "skip_grace": 2.0, "max_s": 300, "match": "impact|hit|crash|explo|break|slam|fall|door|gun|clash|stab|thud", "wave": "seq", "gap": 0.12},
+  "cutscene": {"tracks": "trees_seq.json", "dir": "seq", "gain": 2.0, "skip_grace": 2.0, "max_s": 300, "match": "impact|hit|crash|explo|break|slam|fall|door|gun|clash|stab|thud", "wave": "seq", "gap": 0.12},
 
   "triggers": {
     "puppet_string": {"match": "^SE_PC_MT_Arm_GrappleGun_Pull", "pad": "L2", "effect": "vibrate", "amp": 8, "hz": 9, "hold": 0.22},
